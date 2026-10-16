@@ -1,0 +1,39 @@
+data/packages/com.ivanmurzak.unity.mcp.animation.yml
+  s_eb8bcde0be96a2::t_e23b4749fba18f 7,14,22,24-25
+data/packages/com.ivanmurzak.unity.mcp.cinemachine.yml
+  s_eb8bcde0be96a2::t_b18fe826d26298 7,14,21,23-24
+data/packages/com.ivanmurzak.unity.mcp.inputsystem.yml
+  s_eb8bcde0be96a2::t_7d8338c96deef5 7,13,20,22-23
+data/packages/com.ivanmurzak.unity.mcp.navigation.yml
+  s_eb8bcde0be96a2::t_8857a5f31227e1 7,13,20,22-23
+data/packages/com.ivanmurzak.unity.mcp.particlesystem.yml
+  s_eb8bcde0be96a2::t_8d75f338b9b1c6 5,12,19,21-22
+data/packages/com.ivanmurzak.unity.mcp.probuilder.yml
+  s_eb8bcde0be96a2::t_dafa720b124981 7,13,19,21-22
+data/packages/com.ivanmurzak.unity.mcp.splines.yml
+  s_eb8bcde0be96a2::t_1eede48ab48063 8,15,22,24-25
+data/packages/com.ivanmurzak.unity.mcp.terrain.yml
+  s_eb8bcde0be96a2::t_90cecb2527cfd4 7,14,22,24-25
+data/packages/com.ivanmurzak.unity.mcp.tilemap.yml
+  s_eb8bcde0be96a2::t_695083d2cca65f 7,13,20,22-23
+data/packages/com.ivanmurzak.unity.mcp.timeline.yml
+  s_eb8bcde0be96a2::t_d61c41bd2efe09 7,14,21,23-24
+data/packages/com.ivanmurzak.unity.mcp.yml
+  s_eb8bcde0be96a2::t_ab28133e83155f 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b738e961c8bfe87b59ff574a839c525e6740f20c",
+  "prompts": {},
+  "sessions": {
+    "s_eb8bcde0be96a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14267-6fec-7a30-97a7-931925a48014",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Murzak <Ivan.D.Murzak@gmail.com>"
+    }
+  }
+}
